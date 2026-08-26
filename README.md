@@ -203,10 +203,10 @@ Exactly 5 screenshots at 1920×1080 resolution are included in the `screenshots/
 
 | File | Image | Description |
 | :--- | :--- | :--- |
-| **project-t12g05-1.png** | <img src="screenshots/project-t12g05-1.png" width="400" alt="Scene Overview"> | Overall scene overview (wide angle) : terrain, sky, and lighting. |
-| **project-t12g05-2.png** | <img src="screenshots/project-t12g05-2.png" width="400" alt="Ground Detail">  | Ground detail : flowers, rocks, grass patches, and road path blending. |
-| **project-t12g05-3.png** | <img src="screenshots/project-t12g05-3.png" width="400" alt="Wagon Close-up"> | Wagon close-up : hierarchical model, textures, and horse. |
-| **project-t12g05-4.gif** | <img src="screenshots/project-t12g05-4.gif" width="400" alt="Grass Wind Shader"> | Shader animation (animated GIF) : grass wind shader. |
+| **project-t12g05-1.png** | <img src="project/screenshots/project-t12g05-1.png" width="400" alt="Scene Overview"> | Overall scene overview (wide angle) : terrain, sky, and lighting. |
+| **project-t12g05-2.png** | <img src="project/screenshots/project-t12g05-2.png" width="400" alt="Ground Detail">  | Ground detail : flowers, rocks, grass patches, and road path blending. |
+| **project-t12g05-3.png** | <img src="project/screenshots/project-t12g05-3.png" width="400" alt="Wagon Close-up"> | Wagon close-up : hierarchical model, textures, and horse. |
+| **project-t12g05-4.gif** | <img src="project/screenshots/project-t12g05-4.gif" width="400" alt="Grass Wind Shader"> | Shader animation (animated GIF) : grass wind shader. |
 ---
 
 ## 6. Known Issues / Limitations
